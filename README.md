@@ -77,13 +77,26 @@ xlabel("Time (s)");
 ylabel("Amplitude");
 ```
 # TABULATION
-<img width="839" height="1600" alt="image" src="https://github.com/user-attachments/assets/b24fc09b-9d98-4933-bdd6-b530db7ce8a9" />
+
+
+<img width="665" height="1415" alt="7cf08f5f-8c20-4a52-b269-7d51499230cc" src="https://github.com/user-attachments/assets/ba7cfa1c-f4d3-4c6d-803e-c0fd0ff97732" />
+
 
 # CALCULATION
-<img width="1076" height="1599" alt="image" src="https://github.com/user-attachments/assets/4488eb09-81ae-43f0-9f17-68f3393c084c" />
-<img width="1370" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad46a804-1a45-42c0-82b0-24c28d603849" />
+
+<img width="1390" height="1600" alt="5e3a64b6-01eb-4c54-b20c-3739c2455885" src="https://github.com/user-attachments/assets/c1176374-0d7b-4986-bac6-9e109fa9b2f8" />
+
+
+
+
+<img width="899" height="1599" alt="a8f0b2c7-0f23-4115-823c-79090111da32" src="https://github.com/user-attachments/assets/f486705f-9619-40be-bfc6-e1dbba7bb4da" />
+
+
 # MODEL GRAPH
-![Uploading image.png…]()
+
+
+<img width="1299" height="908" alt="5a654329-d2cc-47f6-9345-6f1b086756fe" src="https://github.com/user-attachments/assets/33f9dab5-02ae-48c0-9fe0-8c6029435c17" />
+
 
 
 # RESULT
